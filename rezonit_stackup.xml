@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<c:Control xmlns:c="http://www.ansys.com/control" schemaVersion="1.0">
+  <Stackup schemaVersion="1.0">
+    <Materials>
+      <Material Name="copper">
+        <Permeability>
+          <Double>0.999991</Double>
+        </Permeability>
+        <Conductivity>
+          <Double>58000000</Double>
+        </Conductivity>
+        <ThermalConductivity>
+          <Double>400</Double>
+        </ThermalConductivity>
+        <SpecificHeat>
+          <Double>385</Double>
+        </SpecificHeat>
+        <ThermalExpansionCoefficient>
+          <Double>1.77e-05</Double>
+        </ThermalExpansionCoefficient>
+        <MassDensity>
+          <Double>8933</Double>
+        </MassDensity>
+        <YoungsModulus>
+          <Double>120000000000</Double>
+        </YoungsModulus>
+        <PoissonsRatio>
+          <Double>0.38</Double>
+        </PoissonsRatio>
+      </Material>
+      <Material Name="ro4003">
+        <Permittivity>
+          <Double>3.55</Double>
+        </Permittivity>
+        <Permeability>
+          <Double>1</Double>
+        </Permeability>
+        <DielectricLossTangent>
+          <Double>0.0027</Double>
+        </DielectricLossTangent>
+        <MagneticLossTangent>
+          <Double>0</Double>
+        </MagneticLossTangent>
+        <ThermalConductivity>
+          <Double>0.01</Double>
+        </ThermalConductivity>
+        <SpecificHeat>
+          <Double>0</Double>
+        </SpecificHeat>
+        <ThermalExpansionCoefficient>
+          <Double>0</Double>
+        </ThermalExpansionCoefficient>
+        <MassDensity>
+          <Double>0</Double>
+        </MassDensity>
+        <YoungsModulus>
+          <Double>0</Double>
+        </YoungsModulus>
+        <PoissonsRatio>
+          <Double>0</Double>
+        </PoissonsRatio>
+      </Material>
+      <Material Name="ro4450f">
+        <Permittivity>
+          <Double>3.52</Double>
+        </Permittivity>
+        <DielectricLossTangent>
+          <Double>0.002</Double>
+        </DielectricLossTangent>
+      </Material>
+    </Materials>
+    <Layers LengthUnit="um">
+      <Layer Color="#ef2929" FillMaterial="ro4003" Material="copper" Name="top" Thickness="18" Type="conductor"/>
+      <Layer Color="#1a291f" Material="ro4450f" Name="substrate1" Thickness="1524" Type="dielectric"/>
+      <Layer Color="#44614c" Material="ro4450f" Name="prepreg1" Thickness="102" Type="dielectric"/>
+      <Layer Color="#553755" Material="ro4003" Name="substrate2" Thickness="1524" Type="dielectric"/>
+      <Layer Color="#44614c" Material="ro4450f" Name="prepreg2" Thickness="102" Type="dielectric"/>
+      <Layer Color="#ad7fa8" FillMaterial="ro4003" Material="copper" Name="l1" Thickness="18"/>
+      <Layer Color="#553755" Material="ro4003" Name="substrate3" Thickness="508" Type="dielectric"/>
+      <Layer Color="#8ae234" FillMaterial="ro4003" Material="copper" Name="bottom" Thickness="18" Type="conductor"/>
+      <Layer Color="#efa15d" FillMaterial="ro4003" Material="copper" Name="res_film" Thickness="0" Type="conductor"/>
+      <Layer Color="#353981" Name="Outline" Type="outline"/>
+      <Layer Color="#0000ff" Name="Assembly Top" Type="assembly"/>
+      <Layer Color="#00ff00" Name="Silkscreen Top" Type="silkscreen"/>
+    </Layers>
+  </Stackup>
+</c:Control>
