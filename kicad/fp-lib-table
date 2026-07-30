@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "s_band_patch") (type "KiCad") (uri "${KIPRJMOD}/s_band_patch.pretty") (options "") (descr ""))
+)
