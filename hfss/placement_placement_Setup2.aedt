@@ -8,7 +8,7 @@ $begin 'AnsoftProject'
 		$begin 'FactoryHeader'
 			$begin 'geometry3deditor'
 				KernelVersion(2, 0)
-				ProjectContainsGeometry3D='1'
+				ProjectContainsGeometry3D='0'
 			$end 'geometry3deditor'
 		$end 'FactoryHeader'
 	$end 'Desktop'
@@ -252,8 +252,8 @@ $begin 'AnsoftProject'
 				$end 'Properties'
 				CompExtID=6
 				$begin 'Parameters'
-					MenuProp('CoSimulator', 'D', '', 'DefaultNetlist', 0)
 					ButtonProp('CosimDefinition', 'D', '', 'Edit', 'Edit', 40501, ButtonPropClientData())
+					MenuProp('CoSimulator', 'D', '', 'DefaultNetlist', 0)
 				$end 'Parameters'
 				$begin 'CosimDefinitions'
 					$begin 'CosimDefinition'
@@ -2898,8 +2898,6 @@ $begin 'AnsoftProject'
 			$begin 'PlotDefaults'
 				Default_SolutionId=2
 				Default_PlotFolder='Automatic'
-				Default_Phase='0deg'
-				Default_Freq='2.25GHz'
 			$end 'PlotDefaults'
 			$begin 'FieldsPlotManagerID'
 				NextUniqueID=0
@@ -3152,10 +3150,8 @@ $begin 'AnsoftProject'
 					ID=3
 					Name='Sweep1'
 					$begin 'SimDataExtractor'
-						SimValue('St(p1_T1,p1_T1)', 2, 90, false, SimValueID=843, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
-						SimValue('St(p2_T1,p1_T1)', 2, 90, false, SimValueID=844, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
-						SimValue('St(p3_T1,p1_T1)', 2, 90, false, SimValueID=845, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
-						SimValue('St(p4_T1,p1_T1)', 2, 90, false, SimValueID=846, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+						SimValue('St(p3_T1,p1_T1)', 2, 90, false, SimValueID=1024, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+						SimValue('St(p4_T1,p1_T1)', 2, 90, false, SimValueID=1025, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
 						$begin 'Sweeps'
 							$begin 'PostprocessSweep'
 								Variable='Freq'
@@ -3267,7 +3263,7 @@ $begin 'AnsoftProject'
 				DesignInstanceID=2
 				$begin 'WindowPosition'
 					$begin 'EditorWindow'
-						Circuit(Editor3d(View('View Orientation Gadget'=1, WindowPos(3, -1, -1, -4, -23, 40, 44, 880, 770), OrientationMatrix(0.00444715190678835, -0.00256756460294127, 0.00363108445890248, 0, 0.00444715190678835, 0.00256756460294127, -0.00363108445890248, 0, 0, 0.00513512874022126, 0.00363108445890248, 0, 0, -0.0226764976978302, -5.42064762115479, 1, 0, -1.08749008178711, 1.14509665966034, -0.996515154838562, 0.913586676120758, 0.699752807617188, 10.1094722747803), Drawings[31: 'Port1', 'Port_p1', 'Port_p2', 'Port_p3', 'Port_p4', 'air', 'bottom', 'bottom_L1', 'bottom_L2', 'bottom_L3', 'bottom_t_fill', 'chassis', 'chassis_t_fill', 'gnd', 'gnd_L1', 'gnd_t_fill', 'prepreg1', 'prepreg2', 'substrate1', 'substrate2', 'substrate3', 'top', 'top_L1', 'top_t_fill', 'via_3', 'via_4', 'via_5', 'RadiatingSurface', '', '', ''], 'View Data'('Render Mode'=1, 'Show Ruler'=1, 'Coordinate Systems View Mode'=1, 'CS Triad View Mode'=0, 'Render Facets'=1, GridVisible=1, GridAutoAdjust=1, GridAutoExtents=1, GridType='Rect', GridStyle='Line', NumPixels=30, dXForGrid=10, dYForGrid=10, dZForGrid=10, dRForGrid=10, dThetaForGrid=10), ClipPlanes(ClipPlaneOptions(DisableWhenDrawingNewPlane=true, ForceOpqaueForUnclipped=false, ShowClipped=false, Transparency=0, HandleColor=16776960)))))
+						Circuit(Editor3d(View('View Orientation Gadget'=1, WindowPos(5, -1, -1, -4, -23, 40, 44, 880, 770), OrientationMatrix(0.00412453338503838, -0.00238130032084882, 0.00336766731925309, 0, 0.00412453338503838, 0.00238130032084882, -0.00336766731925309, 0, 0, 0.00476260064169765, 0.00336766731925309, 0, 0, -0.0210316460579634, -5.65291357040405, 1, 0, -0.916512072086334, 0.916512072086334, -1.28422558307648, 1.28422558307648, 1.27449607849121, 10.0015878677368), Drawings[31: 'Port1', 'Port_p1', 'Port_p2', 'Port_p3', 'Port_p4', 'air', 'bottom', 'bottom_L1', 'bottom_L2', 'bottom_L3', 'bottom_t_fill', 'chassis', 'chassis_t_fill', 'gnd', 'gnd_L1', 'gnd_t_fill', 'prepreg1', 'prepreg2', 'substrate1', 'substrate2', 'substrate3', 'top', 'top_L1', 'top_t_fill', 'via_3', 'via_4', 'via_5', 'RadiatingSurface', '', '', ''], 'View Data'('Render Mode'=1, 'Show Ruler'=1, 'Coordinate Systems View Mode'=1, 'CS Triad View Mode'=0, 'Render Facets'=1, GridVisible=1, GridAutoAdjust=1, GridAutoExtents=1, GridType='Rect', GridStyle='Line', NumPixels=30, dXForGrid=20, dYForGrid=20, dZForGrid=20, dRForGrid=20, dThetaForGrid=10), ClipPlanes(ClipPlaneOptions(DisableWhenDrawingNewPlane=true, ForceOpqaueForUnclipped=false, ShowClipped=false, Transparency=0, HandleColor=16776960)))))
 					$end 'EditorWindow'
 				$end 'WindowPosition'
 				$begin 'ReportSetup'
@@ -3357,7 +3353,7 @@ $begin 'AnsoftProject'
 								Title=''
 								Domain=''
 								$begin 'Migration'
-									MigVersion(0, 0, 'mig(0.0)')
+									MigVersion(1, 0, '2021R1 mig(1.0)')
 								$end 'Migration'
 								$begin 'Graph2DsV2'
 									$begin 'Graph2D'
@@ -4618,7 +4614,7 @@ $begin 'AnsoftProject'
 									$end 'DocDefaultAttributes'
 									$begin 'PerViewPlotAttributeStoreMap'
 										$begin 'MapItem'
-											ItemID=36
+											ItemID=-1
 											$begin 'PlotAttributeStoreMap'
 												$begin 'MainMapItem'
 													$begin 'SubMapItem'
@@ -4711,6 +4707,30 @@ $begin 'AnsoftProject'
 																	ModifyPosition=false
 																$end 'OverlayLayoutAttribute'
 															$end 'Dock_0'
+															$begin 'Dock_1'
+																$begin 'OverlayLayoutAttribute'
+																	$begin 'BoundingRect'
+																		Top=5000
+																		Left=0
+																		Bottom=10000
+																		Right=10000
+																	$end 'BoundingRect'
+																	ModifySize=false
+																	ModifyPosition=false
+																$end 'OverlayLayoutAttribute'
+															$end 'Dock_1'
+															$begin 'Dock_2'
+																$begin 'OverlayLayoutAttribute'
+																	$begin 'BoundingRect'
+																		Top=0
+																		Left=0
+																		Bottom=5000
+																		Right=10000
+																	$end 'BoundingRect'
+																	ModifySize=false
+																	ModifyPosition=false
+																$end 'OverlayLayoutAttribute'
+															$end 'Dock_2'
 														$end 'DockableOverlayLayoutAttribute'
 													$end 'SubMapItem'
 												$end 'MainMapItem'
@@ -4765,26 +4785,6 @@ $begin 'AnsoftProject'
 							ReportID=1
 							$begin 'WindowInfoList'
 								$begin 'Report2D'
-									$begin 'ViewInfo'
-										$begin 'WrapperView'
-											ID(36)
-										$end 'WrapperView'
-										$begin 'WrapperDoc'
-											HiddenDrawings()
-											$begin 'DispType'
-												PlotType=1
-												$begin 'CurveMed'
-													$begin 'MedCamera'
-														$begin 'svrc'
-															svid=4
-															view(36, cam(XYCam(false, true, true, true, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1)))
-														$end 'svrc'
-													$end 'MedCamera'
-												$end 'CurveMed'
-											$end 'DispType'
-										$end 'WrapperDoc'
-										WindowPos(WindowPos(5, -1, -1, -4, -23, 320, 352, 1596, 1082))
-									$end 'ViewInfo'
 								$end 'Report2D'
 							$end 'WindowInfoList'
 						$end 'Terminal S Parameter Plot 1'
@@ -4828,38 +4828,6 @@ $begin 'Design_0.setup/NativeGeometryFiles'
 NumFiles= 27
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000467.x_b
-BIN000000007177
-**ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
-**PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
-**PART1;
-MC=unknown;
-MC_MODEL=unknown;
-MC_ID=unknown;
-OS=unknown;
-OS_RELEASE=unknown;
-FRU=sdl_parasolid_customer_support;
-APPL=Electronics Desktop;
-SITE=unknown;
-USER=unknown;
-FORMAT=binary;
-GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000467.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000467.x_b;
-DATE=unknown;
-**PART2;
-SCH=SCH_3501210_35102;
-USFLD_SIZE=0;
-**PART3;
-**END_OF_HEADER*****************************************************************
-B3   : TRANSMIT FILE created by modeller version 3501210   SCH_3501210_35102_13006ç     ° PART_XMT_BLOCK	Part list	n_entries   dindex_map_offset   d	index_mapR  schema_embedding_mapR  mesh_offset_dataÎ  entriesí                  $CCCIlatticeŞ  CCCImeshî Ipolylineğ CCCCCCCDIowner CCCIboundary_latticeŞ  CCCIboundary_meshî Iboundary_polylineğ CCCAindex_map_offset   dA	index_mapR  Anode_id_index_mapR  Aschema_embedding_mapR  Achild  Alowest_node_id   dAmesh_offset_dataÎ  Z ‚                @@:Œ0âyE>      	 
-                                      @@:Œ0âyE>                           Q ÿ               F CI	list_type   uI
-notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ                    ÿ             ÿ                                 	CCCCCCIframeæ  CAowner  Z          V  ÿ           n™’¼Â J CIindex_map_offset   dCCZ                                Q                Q                P CCCCCDIlegal_owners   lCZ       D                        S ÿ         @@O ÿ     SDL/TYSA_DENSITYP     ! " (#                     T ÿ    UNIT=mmO    " AEDT_EntityName_V1P     # $ (#                     S     {®Gáz„?O    $ AEDT_ExtentScale_V1Q     ‚   %  &     ' F                  ( (   \      )   *  2 ÿ	 W    ) +   +.²ï§Æá?.²ï§Æá¿F™2ÉÈ©?ÿÿÿÿÿÿï¿                                      ğ? ÿ
- [     ,   +.²ï§Æá?.²ï§Æá?F™2ÉÈ©?       €        ÿÿÿÿÿÿï¿  D    - .  .²ï§Æá?.²ï§Æá¿p™Óe1±©?       *  /  V  ÿ K   0   n™’¼Â1  2 
-         3 4  5 6   n™’¼Â Q    3 x   7    8 9  :  ÿ4  ; < =  > ?  @ + 5 
-   9 =  A B   n™’¼Â  6      B C .²ï§Æá?.²ï§Æá¿F™2ÉÈ©? B     5 D 6 .²ï§Æá¿.²ï§Æá¿F™2ÉÈ©? C G    E 6 F .²ï§Æá?.²ï§Æá?p™Óe1±©? E =   G H I  C   n™’¼Â  F F    I C . .²ï§Æá¿.²ï§Æá?p™Óe1±©? I ;   J K L E F   n™’¼Â  . E    L F  .²ï§Æá¿.²ï§Æá¿p™Óe1±©? L 9   M N - I .   n™’¼Â Q    M }   7 L   O J  P  N  Q R S L T U  V + - 7   O W X L    n™’¼Â Q    O |   7 -   Y M  Z  W  [ @ V - \ ]  ^ + X    Y _ A - `   n™’¼Â Q    Y {   7 X   a O  b  _  c 1 d X e f  < - A    a e 5 X D   n™’¼Â  `     X  D .²ï§Æá?.²ï§Æá?F™2ÉÈ©? D     A ` B .²ï§Æá¿.²ï§Æá?F™2ÉÈ©?Q    a z   7 A   9 Y  g  e  ; = < A _ f  d + ÿ;     < h   =  ; 4 e 5 i j  R + <  ; e 4 X k l  m + f    n   n™’¼Âe j l o     d  c _ K A S 2  i - c P    K p   K  c d 1 I H q  S + S  Q N i I d 2  T + 2 J   r   n™’¼ÂS  s ,     i  Q S R A = j   - Q N    N t   R  Q i N 5 V s  > - j    u   n™’¼Â= ? f v    Q    u q   7 j   w n  x  ?    w   n™’¼Â4 y j z     v     j o z  +.²ï§Æá¿.²ï§Æá?F™2ÉÈ©?              ğ¿         o 	    f  v  +.²ï§Æá?.²ï§Æá?F™2ÉÈ©?      ğ¿                 z     ? v {  +.²ï§Æá¿.²ï§Æá¿F™2ÉÈ©?      ğ?                 {     l z |  +.²ï§Æá?.²ï§Æá¿F™2ÉÈ©?              ğ?         l    }   n™’¼Â< f ] {     | C    q { ~  +.²ï§Æá?.²ï§Æá?p™Óe1±©?      ğ¿                 q 3      n™’¼ÂK U € |     ~ B    U |   +.²ï§Æá¿.²ï§Æá?p™Óe1±©?              ğ¿         U 1   ‚   n™’¼ÂN ] q ~      A    ] ~ ƒ  +.²ï§Æá¿.²ï§Æá¿p™Óe1±©?      ğ?                 ] /   „   n™’¼ÂW l U      ƒ @    €  …  +.²ï§Æá?.²ï§Æá¿p™Óe1±©?              ğ?         € 5   8   n™’¼Â† q  ƒ     … X    y ƒ ‡  +.²ï§Æá?.²ï§Æá¿F™2ÉÈ©?       €        ÿÿÿÿÿÿï¿ y H   ˆ   n™’¼Â^ s ? …     ‡ Y    s … ,  +.²ï§Æá¿.²ï§Æá¿F™2ÉÈ©?       €        ÿÿÿÿÿÿï¿ s I   ‰   n™’¼ÂV 2 y ‡     , Z    2 ‡ 
-  +.²ï§Æá¿.²ï§Æá?F™2ÉÈ©?       €        ÿÿÿÿÿÿï¿Q    ‰ n   7 s   r ˆ  Š  V  [ W > L R s  \ + [ L    W ‹   >  [ V @ 5 4 ?   - \  Œ T  L W ]   - Œ .        T  Œ H \ I N U   -   Œ \ H - † €   - H  Œ  T E K q  1 - †   m ^ E  €   +  R    † )   m   k † X 1    - ^   † k - @ y   + k   ^ m  < l   - @  [ > W  ^ y  k - 1  c K _ E m   † + ÿ) S      n™’¼Âp    	 -  p  / Q     f   7 )   ‘ ’  “  p Q   ’   n™’¼Ât ) c  + -  t ) /  /           ) Q    ’ g   7 p    ”  •  t O   ”   n™’¼Â‹ p Q  – -  ‹ p / 2 + V    p – 	  +.²ï§Æá?.²ï§Æá?F™2ÉÈ©?       €ÿÿÿÿÿÿï¿                       €      ğ¿2 – U    t — +  +.²ï§Æá¿.²ï§Æá?F™2ÉÈ©?ÿÿÿÿÿÿï?                                      ğ¿2 — T    ‹ ˜ –  +.²ï§Æá¿.²ï§Æá¿F™2ÉÈ©?       €ÿÿÿÿÿÿï?                       €      ğ? ‹ M   ™   n™’¼Âh t [  — -  h t / 2 ˜ ?     š —  +                p™Óe1±©?               €      ğ?      ğ?               €  ,   ›   n™’¼Â h Œ  ˜ -   h / 2 š     h  ˜  +                F™2ÉÈ©?               €      ğ?      ğ?               € h    œ   n™’¼Â ‹ ;  š +   ‹ / Q    œ j   7 h   ™ ›   P    7  Ÿ (#                     Q    ™ i   7 ‹   ” œ    Q    › k   7    œ 0  ¡ R ÿ    Ø  Q    0 l   7    › r  ¢ R    ¡ Ù  Q    r m   7 2   0 ‰  £ R    ¢ Ú  R    £ Û  Q    ” h   7 t   ’ ™  ¤ R      ×  R    ¤ Ö  O    Ÿ AEDT_EntityID_V1R    • Õ  Q    ‘ e   7  ¥ ¦    § R    “ Ô  Q    ¥ d     ¨ ‘    © Q    ¦ €   ª  ‘ &   « R    § Ó  P    ª ¬ ­ h                      Q    &    ®  ¦    ¯ S    « QQQQQQá?\\\\\\ì?Ê?P    ® ° ± Q             T    ¯ bottom_t_fillO    ± SDL/TYSA_NAMEO    ­ SDL/TYSA_COLOUR_2P      ² (#                     Q    ¨ c      ¥    ³ R    ©    ÿÿÿÿ4âŠ€   T    ³ bottom_t_fillO    ² AEDT_BODYFlagGroupColor_V1Q    ˆ o   7 y   ‰ w  ´ R    Š Ü  Q    w p   7 ?   ˆ u  µ R    ´ İ  R    µ Ş  Q    8 w   7 €    3  ¶ Q     v   7 q   ‚ 8  · R    ¶ å  Q    ‚ u   7 U   „   ¸ R    · ä  Q    „ t   7 ]   } ‚  ¹ R    ¸ ã  Q    } s   7 l   n „  º R    ¹ â  Q    n r   7 f   u }  » R    º á  R    » à  R    x ß  Q    9 y   7 5   3 a  ¼ R    g è  R    ¼ ç  R    b é  R    Z ê  Q    J ~   7 I   M G  ½ R    P ë  Q    G    7 E   J   ¾ R    ½ ì  R    ¾ í  R    : æ   * ]         S J    (         ¨ ¥ G ¦ &                P    % 7 ¿ (#                        T    ' ro4003O    ¿ AEDT_MaterialName_V1  $end 'x_b'
-$begin 'x_b'
-Design_0.setup/NativeGeometryFiles/0001010.x_b
 BIN000000007171
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
@@ -4875,8 +4843,40 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001010.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001010.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000467.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000467.x_b;
+DATE=unknown;
+**PART2;
+SCH=SCH_3501210_35102;
+USFLD_SIZE=0;
+**PART3;
+**END_OF_HEADER*****************************************************************
+B3   : TRANSMIT FILE created by modeller version 3501210   SCH_3501210_35102_13006ç     ° PART_XMT_BLOCK	Part list	n_entries   dindex_map_offset   d	index_mapR  schema_embedding_mapR  mesh_offset_dataÎ  entriesí                  $CCCIlatticeŞ  CCCImeshî Ipolylineğ CCCCCCCDIowner CCCIboundary_latticeŞ  CCCIboundary_meshî Iboundary_polylineğ CCCAindex_map_offset   dA	index_mapR  Anode_id_index_mapR  Aschema_embedding_mapR  Achild  Alowest_node_id   dAmesh_offset_dataÎ  Z ‚                @@:Œ0âyE>      	 
+                                      @@:Œ0âyE>                           Q ÿ               F CI	list_type   uI
+notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ                    ÿ             ÿ                                 	CCCCCCIframeæ  CAowner  Z          V  ÿ           n™’¼Â J CIindex_map_offset   dCCZ                                Q                Q                P CCCCCDIlegal_owners   lCZ       D                        S ÿ         @@O ÿ     SDL/TYSA_DENSITYP     ! " (#                     T ÿ    UNIT=mmO    " AEDT_EntityName_V1P     # $ (#                     S     {®Gáz„?O    $ AEDT_ExtentScale_V1Q     ‚   %  &     ' F                  ( (   \      )   *  2 ÿ	 W    ) +   +.²ï§Æá?.²ï§Æá¿F™2ÉÈ©?ÿÿÿÿÿÿï¿                                      ğ? ÿ
+ [     ,   +.²ï§Æá?.²ï§Æá?F™2ÉÈ©?       €        ÿÿÿÿÿÿï¿  D    - .  .²ï§Æá?.²ï§Æá¿p™Óe1±©?       *  /  V  ÿ K   0   n™’¼Â1  2 
+         3 4  5 6   n™’¼Â Q    3 x   7    8 9  :  ÿ4  ; < =  > ?  @ + 5 
+   9 =  A B   n™’¼Â  6      B C .²ï§Æá?.²ï§Æá¿F™2ÉÈ©? B     5 D 6 .²ï§Æá¿.²ï§Æá¿F™2ÉÈ©? C G    E 6 F .²ï§Æá?.²ï§Æá?p™Óe1±©? E =   G H I  C   n™’¼Â  F F    I C . .²ï§Æá¿.²ï§Æá?p™Óe1±©? I ;   J K L E F   n™’¼Â  . E    L F  .²ï§Æá¿.²ï§Æá¿p™Óe1±©? L 9   M N - I .   n™’¼Â Q    M }   7 L   O J  P  N  Q R S L T U  V + - 7   O W X L    n™’¼Â Q    O |   7 -   Y M  Z  W  [ @ V - \ ]  ^ + X    Y _ A - `   n™’¼Â Q    Y {   7 X   a O  b  _  c 1 d X e f  < - A    a e 5 X D   n™’¼Â  `     X  D .²ï§Æá?.²ï§Æá?F™2ÉÈ©? D     A ` B .²ï§Æá¿.²ï§Æá?F™2ÉÈ©?Q    a z   7 A   9 Y  g  e  ; = < A _ f  d + ÿ;     < h   =  ; 4 e 5 i j  R + <  ; e 4 X k l  m + f    n   n™’¼Âe j l o     d  c _ K A S 2  i - c P    K p   K  c d 1 I H q  S + S  Q N i I d 2  T + 2 J   r   n™’¼ÂS  s ,     i  Q S R A = j   - Q N    N t   R  Q i N 5 V s  > - j    u   n™’¼Â= ? f v    Q    u q   7 j   w n  x  ?    w   n™’¼Â4 y j z     v     j o z  +.²ï§Æá¿.²ï§Æá?F™2ÉÈ©?              ğ¿         o 	    f  v  +.²ï§Æá?.²ï§Æá?F™2ÉÈ©?      ğ¿                 z     ? v {  +.²ï§Æá¿.²ï§Æá¿F™2ÉÈ©?      ğ?                 {     l z |  +.²ï§Æá?.²ï§Æá¿F™2ÉÈ©?              ğ?         l    }   n™’¼Â< f ] {     | C    q { ~  +.²ï§Æá?.²ï§Æá?p™Óe1±©?      ğ¿                 q 3      n™’¼ÂK U € |     ~ B    U |   +.²ï§Æá¿.²ï§Æá?p™Óe1±©?              ğ¿         U 1   ‚   n™’¼ÂN ] q ~      A    ] ~ ƒ  +.²ï§Æá¿.²ï§Æá¿p™Óe1±©?      ğ?                 ] /   „   n™’¼ÂW l U      ƒ @    €  …  +.²ï§Æá?.²ï§Æá¿p™Óe1±©?              ğ?         € 5   8   n™’¼Â† q  ƒ     … X    y ƒ ‡  +.²ï§Æá?.²ï§Æá¿F™2ÉÈ©?       €        ÿÿÿÿÿÿï¿ y H   ˆ   n™’¼Â^ s ? …     ‡ Y    s … ,  +.²ï§Æá¿.²ï§Æá¿F™2ÉÈ©?       €        ÿÿÿÿÿÿï¿ s I   ‰   n™’¼ÂV 2 y ‡     , Z    2 ‡ 
+  +.²ï§Æá¿.²ï§Æá?F™2ÉÈ©?       €        ÿÿÿÿÿÿï¿Q    ‰ n   7 s   r ˆ  Š  V  [ W > L R s  \ + [ L    W ‹   >  [ V @ 5 4 ?   - \  Œ T  L W ]   - Œ .        T  Œ H \ I N U   -   Œ \ H - † €   - H  Œ  T E K q  1 - †   m ^ E  €   +  R    † )   m   k † X 1    - ^   † k - @ y   + k   ^ m  < l   - @  [ > W  ^ y  k - 1  c K _ E m   † + ÿ) S      n™’¼Âp    	 -  p  / Q     f   7 )   ‘ ’  “  p Q   ’   n™’¼Ât ) c  + -  t ) /  /           ) Q    ’ g   7 p    ”  •  t O   ”   n™’¼Â‹ p Q  – -  ‹ p / 2 + V    p – 	  +.²ï§Æá?.²ï§Æá?F™2ÉÈ©?       €ÿÿÿÿÿÿï¿                       €      ğ¿2 – U    t — +  +.²ï§Æá¿.²ï§Æá?F™2ÉÈ©?ÿÿÿÿÿÿï?                                      ğ¿2 — T    ‹ ˜ –  +.²ï§Æá¿.²ï§Æá¿F™2ÉÈ©?       €ÿÿÿÿÿÿï?                       €      ğ? ‹ M   ™   n™’¼Âh t [  — -  h t / 2 ˜ ?     š —  +                p™Óe1±©?               €      ğ?      ğ?               €  ,   ›   n™’¼Â h Œ  ˜ -   h / 2 š     h  ˜  +                F™2ÉÈ©?               €      ğ?      ğ?               € h    œ   n™’¼Â ‹ ;  š +   ‹ / Q    œ j   7 h   ™ ›   P    7  Ÿ (#                     Q    ™ i   7 ‹   ” œ    Q    › k   7    œ 0  ¡ R ÿ    Ø  Q    0 l   7    › r  ¢ R    ¡ Ù  Q    r m   7 2   0 ‰  £ R    ¢ Ú  R    £ Û  Q    ” h   7 t   ’ ™  ¤ R      ×  R    ¤ Ö  O    Ÿ AEDT_EntityID_V1R    • Õ  Q    ‘ e   7  ¥ ¦    § R    “ Ô  Q    ¥ d     ¨ ‘    © Q    ¦ €   ª  ‘ &   « R    § Ó  P    ª ¬ ­ h                      Q    &    ®  ¦    ¯ S    « QQQQQQá?\\\\\\ì?Ê?P    ® ° ± Q             T    ¯ bottom_t_fillO    ± SDL/TYSA_NAMEO    ­ SDL/TYSA_COLOUR_2P      ² (#                     Q    ¨ c      ¥    ³ R    ©    ÿÿÿÿ4âŠ€   T    ³ bottom_t_fillO    ² AEDT_BODYFlagGroupColor_V1Q    ˆ o   7 y   ‰ w  ´ R    Š Ü  Q    w p   7 ?   ˆ u  µ R    ´ İ  R    µ Ş  Q    8 w   7 €    3  ¶ Q     v   7 q   ‚ 8  · R    ¶ å  Q    ‚ u   7 U   „   ¸ R    · ä  Q    „ t   7 ]   } ‚  ¹ R    ¸ ã  Q    } s   7 l   n „  º R    ¹ â  Q    n r   7 f   u }  » R    º á  R    » à  R    x ß  Q    9 y   7 5   3 a  ¼ R    g è  R    ¼ ç  R    b é  R    Z ê  Q    J ~   7 I   M G  ½ R    P ë  Q    G    7 E   J   ¾ R    ½ ì  R    ¾ í  R    : æ   * ]         S J    (         ¨ ¥ G ¦ &                P    % 7 ¿ (#                        T    ' ro4003O    ¿ AEDT_MaterialName_V1  $end 'x_b'
+$begin 'x_b'
+Design_0.setup/NativeGeometryFiles/0001010.x_b
+BIN000000007165
+**ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
+**PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
+**PART1;
+MC=unknown;
+MC_MODEL=unknown;
+MC_ID=unknown;
+OS=unknown;
+OS_RELEASE=unknown;
+FRU=sdl_parasolid_customer_support;
+APPL=Electronics Desktop;
+SITE=unknown;
+USER=unknown;
+FORMAT=binary;
+GUISE=transmit;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001010.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001010.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -4895,7 +4895,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   Q    H    8 F   K   ¿ R    ¾   R    ¿   R    ;    + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( ro4003O    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000089.x_b
-BIN000000007154
+BIN000000007148
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -4910,8 +4910,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000089.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000089.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000089.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000089.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -4927,7 +4927,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   +.²ï§Æá?.²ï§Æá?p™Óe1±©?       €      ğ¿                       €      ğ¿2 — U    u ˜ ,  +.²ï§Æá¿.²ï§Æá?p™Óe1±©?      ğ?                                      ğ¿2 ˜ T    Œ ™ —  +.²ï§Æá¿.²ï§Æá¿p™Óe1±©?       €      ğ?                       €      ğ? Œ M   š   n™’¼Âi u \ 	 ˜ -  i u 0 2 ™ ?     › ˜  +                ÀÕÿ9Ì—'?               €      ğ?      ğ?               €  ,   œ   n™’¼Â i  	 ™ -   i 0 2 ›     i  ™  +                p™Óe1±©?               €      ğ?      ğ?               € i       n™’¼Â Œ < 	 › +   Œ 0 Q     j   8 i   š œ   P    8 Ÿ   (#                     Q    š i   8 Œ   •   ¡ Q    œ k   8     1  ¢ R ÿ    ^   Q    1 l   8    œ s  £ R    ¢ _   Q    s m   8 3   1 Š  ¤ R    £ `   R    ¤ a   Q    • h   8 u   “ š  ¥ R    ¡ ]   R    ¥ \   O      AEDT_EntityID_V1R    – [   Q    ’ e   8  ¦ §  ‘  ¨ R    ” Z   Q    ¦ d   Ÿ  © ’    ª Q    § €   «  ’ '   ¬ R    ¨ Y   P    « ­ ® h                      Q    '    ¯  §    ° S    ¬ Ñ?XXXXXXØ?Ó?P    ¯ ± ² Q             T    ° airO    ² SDL/TYSA_NAMEO    ® SDL/TYSA_COLOUR_2P    Ÿ  ³ (#                     Q    © c      ¦    ´ R    ª    ÿÿÿÿLaD€   T    ´ airO    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹ b   Q    x p   8 @   ‰ v  ¶ R    µ c   R    ¶ d   Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    · k   Q    ƒ u   8 V   … €  ¹ R    ¸ j   Q    … t   8 ^   ~ ƒ  º R    ¹ i   Q    ~ s   8 m   o …  » R    º h   Q    o r   8 g   v ~  ¼ R    » g   R    ¼ f   R    y e   Q    : y   8 6   4 b  ½ R    h n   R    ½ m   R    c o   R    [ p   Q    K ~   8 J   N H  ¾ R    Q q   Q    H    8 F   K   ¿ R    ¾ r   R    ¿ s   R    ; l    + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( airO    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000548.x_b
-BIN000000039312
+BIN000000039306
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -4942,8 +4942,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000548.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000548.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000548.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000548.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5007,7 +5007,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
 ŠL9yª¼2 äu   á2â +        cÿQ²?bÍ‚9z¬?Í;f æ¿Í;f æ¿        Ì;f æ?Ì;f æ¿ÇÄ4j V¾R    FB  S    D¶µµµµµå?àßßßßßß?å?R    ?A  S    =¶µµµµµå?àßßßßßß?å?R    7@  S    5¶µµµµµå?àßßßßßß?å?R    .?  S    ,¶µµµµµå?àßßßßßß?å?R    &>  S    $¶µµµµµå?àßßßßßß?å?S     ¶µµµµµå?àßßßßßß?å?S    ¶µµµµµå?àßßßßßß?å?R    ş2  O    úAEDT_EntityID_V1R    à=  R    ´%  R    «1    †+~ ‰   + + †7v  ( + 7 †C+n y 4 ›+  Ÿ #v '$  - C †O7f q @ —+ y  œ'›v 74 +- O †[C^ i L •+ [ †gOV a X ’+ • –i G^ KH  - g †s[N Y d + a  “K’^ [X O- Š Q k@ ol  -R    E   G   B?H +cÿQ²?        bÍ‚9z¬?                      ğ¿ ?   7 G +›™™™™™á?        bÍ‚9z¬?                      ğ¿R    F™  R    $Ò  R    C œ  R    : ›   + Ö       	  S J    )         ÛŞãbä'              P    & 6 û(#                        T    ( copperO    ûAEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0001118.x_b
-BIN000000007171
+BIN000000007165
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5022,8 +5022,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001118.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001118.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001118.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001118.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5041,7 +5041,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
    ´ top_t_fillO    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹ g  Q    x p   8 @   ‰ v  ¶ R    µ h  R    ¶ i  Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    · p  Q    ƒ u   8 V   … €  ¹ R    ¸ o  Q    … t   8 ^   ~ ƒ  º R    ¹ n  Q    ~ s   8 m   o …  » R    º m  Q    o r   8 g   v ~  ¼ R    » l  R    ¼ k  R    y j  Q    : y   8 6   4 b  ½ R    h s  R    ½ r  R    c t  R    [ u  Q    K ~   8 J   N H  ¾ R    Q v  Q    H    8 F   K   ¿ R    ¾ w  R    ¿ x  R    ; q   + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( ro4003O    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000983.x_b
-BIN000000007172
+BIN000000007166
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5056,8 +5056,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000983.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000983.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000983.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000983.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5075,7 +5075,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
    ´ substrate1O    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹ à  Q    x p   8 @   ‰ v  ¶ R    µ á  R    ¶ â  Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    · é  Q    ƒ u   8 V   … €  ¹ R    ¸ è  Q    … t   8 ^   ~ ƒ  º R    ¹ ç  Q    ~ s   8 m   o …  » R    º æ  Q    o r   8 g   v ~  ¼ R    » å  R    ¼ ä  R    y ã  Q    : y   8 6   4 b  ½ R    h ì  R    ½ ë  R    c í  R    [ î  Q    K ~   8 J   N H  ¾ R    Q ï  Q    H    8 F   K   ¿ R    ¾ ğ  R    ¿ ñ  R    ; ê   + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( ro4450fO    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000143.x_b
-BIN000000015776
+BIN000000015770
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5090,8 +5090,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000143.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000143.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000143.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000143.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5119,7 +5119,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
  ºR    ¹¤   Q    0  8    ş  »R    º¥   Q    ş 1  8 ü   û  ¼R    »¦   Q    û 2  8 Ã   ş Â  ½R    ¼§   Q    Â 3  8 ¾   û ø  ¾R    ½¨   Q    ø 4  8 Ä   Â ÷  ¿R    ¾©   Q    ÷ 5  8 Ë   ø É  ÀR    ¿ª   Q    É 6  8 @   ÷ Ç  ÁR    À«   R    Á¬   R    Ê ­   Q    : Q  8 6   4 ®  ÂQ    ¬ S  8 «   ® ©  ÃR    ° È   Q    © T  8 §   ¬ ¥  ÄR    ÃÉ   Q    ¥ U  8 £   © ¡  ÅR    ÄÊ   Q    ¡ V  8 Ÿ   ¥   ÆR    ÅË   Q     W  8 ›   ¡ ™  ÇR    ÆÌ   Q    ™ X  8 —    •  ÈR    ÇÍ   Q    • Y  8 “   ™ ‘  ÉR    ÈÎ   Q    ‘ Z  8    • ‡  ÊR    ÉÏ   Q    ‡ [  8 …   ‘ ~  ËR    ÊĞ   R    ËÑ   R    ÂÇ   R    ˆ Ò   R     Ó   Q    o _  8 n   r l  ÌR    u Ô   Q    l `  8 j   o h  ÍR    ÌÕ   Q    h a  8 f   l d  ÎR    ÍÖ   Q    d b  8 b   h `  ÏR    Î×   Q    ` c  8 ^   d \  ĞR    ÏØ   Q    \ d  8 Z   ` X  ÑR    ĞÙ   Q    X e  8 V   \ T  ÒR    ÑÚ   Q    T f  8 R   X P  ÓR    ÒÛ   Q    P g  8 N   T L  ÔR    ÓÜ   Q    L h  8 J   P H  ÕR    Ôİ   Q    H i  8 F   L   ÖR    ÕŞ   R    Öß   R    ; Æ    +       	  S J    )         ’H '                P    & 8 ×(#                        T    ( copperO    ×AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000725.x_b
-BIN000000039318
+BIN000000039312
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5134,8 +5134,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000725.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000725.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000725.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000725.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5200,7 +5200,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
 ŠL9yª¼R    Fó  S    D¶µµµµµå?àßßßßßß?å?R    ?ò  S    =¶µµµµµå?àßßßßßß?å?R    7ñ  S    5¶µµµµµå?àßßßßßß?å?R    .ğ  S    ,¶µµµµµå?àßßßßßß?å?R    &ï  S    $¶µµµµµå?àßßßßßß?å?S     ¶µµµµµå?àßßßßßß?å?S    ¶µµµµµå?àßßßßßß?å?R    şã  O    úAEDT_EntityID_V1R    àî  R    ´Ö  R    «â    †+~ ‰   + + †7v  ( + 7 †C+n y 4 ›+  Ÿ #v '$  - C †O7f q @ —+ y  œ'›v 74 +- O †[C^ i L •+ [ †gOV a X ’+ • –i G^ KH  - g †s[N Y d + a  “K’^ [X O- Š Q k@ ol  -R    ö   G   B?H +        ›™™™™™á¿bÍ‚9z¬?                      ğ¿ ?   7 G +        cÿQ²¿bÍ‚9z¬?                      ğ¿R    FJ  R    $ƒ  R    C M  R    : L   + Ö       	  S J    )         ÛŞãbä'              P    & 6 û(#                        T    ( copperO    ûAEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000010.x_b
-BIN000000009075
+BIN000000009069
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5215,8 +5215,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000010.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000010.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000010.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000010.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5233,7 +5233,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
    P    × Ù Ú h                      Q    ' µ   Û  Ó    Ü S    Ø è?è?è?P    Û İ Ş Q             T    Ü Port1O    Ş SDL/TYSA_NAMEO    Ú SDL/TYSA_COLOUR_2P    Î  ß (#                     Q    Õ ‹      Ò    à R    Ö     ÿÿÿÿÀÀÀ€   T    à Port1O    ß AEDT_BODYFlagGroupColor_V12 Â W    ¶ À ¼  +                p™Óe1±©?               €      ğ?      ğ?               € ¶ <   á   n™’¼Â | ´ 	 Â -   | 0 2 À #    |  Â  +                8-xÑW¶?               €      ğ?      ğ?               €Q    á •   8 ¶   ¾ 1  â Q    ¾ ”   8 |   » á  ã Q    1 –   8    á ®  ä R    â    R    ä    R    ã    R    ¿     =  < o 5 a ¹ —  ¸ + o  < u = i h p  n + p    å   n™’¼Âo € — æ    Q    å     8 p   ç ™  è  €    ç   n™’¼Âu z p •     æ 	    p  •  +ÇK7‰A`Ñ¿®GázÖ¿8-xÑW¶?öÿÿÿÿÿß¿­LXèz¶ë?         •     € æ …  +°rh‘í|Ñ¿(rW’ÑâÕ¿8-xÑW¶?      ğ¿                Q    ç Ÿ   8 €   „ å  é Q    „    8 z    ç  ê R    é    R    ê    Q    ™ ¡   8 —   å ¦  ë R    è    Q    ¦ ¢   8 f   ™ ¤  ì R    ë    Q    ¤ £   8 ^   ¦ ¢  í R    ì    Q    ¢ ¤   8 ‰   ¤    î R    í     Q      ¥   8    ¢ œ  ï R    î !   Q    œ ¦   8 š     9  ğ R    ï "   Q    9 §   8    œ 4  ñ R    ğ #   R    ñ $      ±  Q q ƒ ‹  y - ƒ  ‚ T y N  ‹  ˆ +Q    ­ ˜   8 ‹   ® Š  ò R    °    Q    Š ™   8 †   ­ «  ó R    ò    Q    « š   8 Œ   Š ª  ô R    ó    Q    ª ›   8 “   « ‘  õ R    ô    Q    ‘ œ   8 @   ª   ö R    õ    R    ö    R    ’    Q    : ©   8 6   4 v  ÷ Q    t «   8 q   v k  ø R    x '   Q    k ¬   8 i   t b  ù R    ø (   R    ù )   R    ÷ &   R    l *   R    c +   Q    S °   8 R   V P  ú R    Y ,   Q    P ±   8 N   S L  û R    ú -   Q    L ²   8 J   P H  ü R    û .   Q    H ³   8 F   L   ı R    ü /   R    ı 0   R    ; %    + ƒ       	  S J    )         Õ Ò H Ó '                P    & 8 ş (#                        T    ( copperO    ş AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0001037.x_b
-BIN000000007171
+BIN000000007165
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5248,8 +5248,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001037.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001037.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001037.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001037.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5267,7 +5267,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
    ´ substrate3O    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹   Q    x p   8 @   ‰ v  ¶ R    µ   R    ¶   Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    ·   Q    ƒ u   8 V   … €  ¹ R    ¸   Q    … t   8 ^   ~ ƒ  º R    ¹   Q    ~ s   8 m   o …  » R    º   Q    o r   8 g   v ~  ¼ R    »   R    ¼   R    y   Q    : y   8 6   4 b  ½ R    h "  R    ½ !  R    c #  R    [ $  Q    K ~   8 J   N H  ¾ R    Q %  Q    H    8 F   K   ¿ R    ¾ &  R    ¿ '  R    ;     + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( ro4003O    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000305.x_b
-BIN000000015782
+BIN000000015776
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5282,8 +5282,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000305.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000305.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000305.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000305.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5316,7 +5316,7 @@ mÅÕ)Ò?d›ŒÃÆÕ?F™2ÉÈ©?       €        ÿÿÿÿÿÿï¿ Ë Æ   ÷   n™’¼Âƒ Ä @ ô     
  ºR    ¹F  Q    0  8    ş  »R    ºG  Q    ş 1  8 ü   û  ¼R    »H  Q    û 2  8 Ã   ş Â  ½R    ¼I  Q    Â 3  8 ¾   û ø  ¾R    ½J  Q    ø 4  8 Ä   Â ÷  ¿R    ¾K  Q    ÷ 5  8 Ë   ø É  ÀR    ¿L  Q    É 6  8 @   ÷ Ç  ÁR    ÀM  R    ÁN  R    Ê O  Q    : Q  8 6   4 ®  ÂQ    ¬ S  8 «   ® ©  ÃR    ° j  Q    © T  8 §   ¬ ¥  ÄR    Ãk  Q    ¥ U  8 £   © ¡  ÅR    Äl  Q    ¡ V  8 Ÿ   ¥   ÆR    Åm  Q     W  8 ›   ¡ ™  ÇR    Æn  Q    ™ X  8 —    •  ÈR    Ço  Q    • Y  8 “   ™ ‘  ÉR    Èp  Q    ‘ Z  8    • ‡  ÊR    Éq  Q    ‡ [  8 …   ‘ ~  ËR    Êr  R    Ës  R    Âi  R    ˆ t  R     u  Q    o _  8 n   r l  ÌR    u v  Q    l `  8 j   o h  ÍR    Ìw  Q    h a  8 f   l d  ÎR    Íx  Q    d b  8 b   h `  ÏR    Îy  Q    ` c  8 ^   d \  ĞR    Ïz  Q    \ d  8 Z   ` X  ÑR    Ğ{  Q    X e  8 V   \ T  ÒR    Ñ|  Q    T f  8 R   X P  ÓR    Ò}  Q    P g  8 N   T L  ÔR    Ó~  Q    L h  8 J   P H  ÕR    Ô  Q    H i  8 F   L   ÖR    Õ€  R    Ö  R    ; h   +       	  S J    )         ’H '                P    & 8 ×(#                        T    ( copperO    ×AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000902.x_b
-BIN000000007171
+BIN000000007165
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5331,8 +5331,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000902.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000902.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000902.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000902.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5350,7 +5350,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
    ´ gnd_t_fillO    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹   Q    x p   8 @   ‰ v  ¶ R    µ   R    ¶ ‘  Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    · ˜  Q    ƒ u   8 V   … €  ¹ R    ¸ —  Q    … t   8 ^   ~ ƒ  º R    ¹ –  Q    ~ s   8 m   o …  » R    º •  Q    o r   8 g   v ~  ¼ R    » ”  R    ¼ “  R    y ’  Q    : y   8 6   4 b  ½ R    h ›  R    ½ š  R    c œ  R    [   Q    K ~   8 J   N H  ¾ R    Q   Q    H    8 F   K   ¿ R    ¾ Ÿ  R    ¿    R    ; ™   + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( ro4003O    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000079.x_b
-BIN000000004273
+BIN000000004267
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5365,8 +5365,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000079.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000079.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000079.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000079.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5381,7 +5381,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
  +    	 Q    S 9   6  U V  Q  W R    T P   Q    U 8   N  X S    Y Q    V C   Z  S '   [ R    W O   P    Z \ ] h                      Q    ' D   ^  V    _ S    [ è?è?è?P    ^ ` a Q             T    _ Port_p4O    a SDL/TYSA_NAMEO    ] SDL/TYSA_COLOUR_2P    N  b (#                     Q    X 7      U    c R    Y     ÿÿÿÿÀÀÀ€   T    c Port_p4O    b AEDT_BODYFlagGroupColor_V1 E     - < F   -Q    8 @   6 -   3 C  d R    H W   R    d V    =     A 4 +   -R    D X   R    9 U   J    )         X U B V '                P    & 6 e (#                        T    ( pecO    e AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000956.x_b
-BIN000000007168
+BIN000000007162
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5396,8 +5396,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000956.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000956.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000956.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000956.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5413,7 +5413,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   +.²ï§Æá?.²ï§Æá?wJëÿ¬?       €      ğ¿                       €      ğ¿2 — U    u ˜ ,  +.²ï§Æá¿.²ï§Æá?wJëÿ¬?      ğ?                                      ğ¿2 ˜ T    Œ ™ —  +.²ï§Æá¿.²ï§Æá¿wJëÿ¬?       €      ğ?                       €      ğ? Œ M   š   n™’¼Âi u \ 	 ˜ -  i u 0 2 ™ ?     › ˜  +                _Í‚9z¬?               €      ğ?      ğ?               €  ,   œ   n™’¼Â i  	 ™ -   i 0 2 ›     i  ™  +                wJëÿ¬?               €      ğ?      ğ?               € i       n™’¼Â Œ < 	 › +   Œ 0 Q     j   8 i   š œ   P    8 Ÿ   (#                     Q    š i   8 Œ   •   ¡ Q    œ k   8     1  ¢ R ÿ    Á  Q    1 l   8    œ s  £ R    ¢ Â  Q    s m   8 3   1 Š  ¤ R    £ Ã  R    ¤ Ä  Q    • h   8 u   “ š  ¥ R    ¡ À  R    ¥ ¿  O      AEDT_EntityID_V1R    – ¾  Q    ’ e   8  ¦ §  ‘  ¨ R    ” ½  Q    ¦ d   Ÿ  © ’    ª Q    § €   «  ’ '   ¬ R    ¨ ¼  P    « ­ ® h                      Q    '    ¯  §    ° S    ¬ Ñ?XXXXXXØ?Ó?P    ¯ ± ² Q             T    ° prepreg2O    ² SDL/TYSA_NAMEO    ® SDL/TYSA_COLOUR_2P    Ÿ  ³ (#                     Q    © c      ¦    ´ R    ª    ÿÿÿÿLaD€   T    ´ prepreg2O    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹ Å  Q    x p   8 @   ‰ v  ¶ R    µ Æ  R    ¶ Ç  Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    · Î  Q    ƒ u   8 V   … €  ¹ R    ¸ Í  Q    … t   8 ^   ~ ƒ  º R    ¹ Ì  Q    ~ s   8 m   o …  » R    º Ë  Q    o r   8 g   v ~  ¼ R    » Ê  R    ¼ É  R    y È  Q    : y   8 6   4 b  ½ R    h Ñ  R    ½ Ğ  R    c Ò  R    [ Ó  Q    K ~   8 J   N H  ¾ R    Q Ô  Q    H    8 F   K   ¿ R    ¾ Õ  R    ¿ Ö  R    ; Ï   + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( ro4450fO    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000521.x_b
-BIN000000007176
+BIN000000007170
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5428,8 +5428,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000521.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000521.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000521.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000521.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5446,7 +5446,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   Q    ¦ d   Ÿ  © ’    ª Q    § €   «  ’ '   ¬ R    ¨ 	  P    « ­ ® h                      Q    '    ¯  §    ° S    ¬ ×?ÑĞĞĞĞĞĞ?        P    ¯ ± ² Q             T    ° chassis_t_fillO    ² SDL/TYSA_NAMEO    ® SDL/TYSA_COLOUR_2P    Ÿ  ³ (#                     Q    © c      ¦    ´ R    ª    ÿÿÿÿ C\€   T    ´ chassis_t_fillO    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹   Q    x p   8 @   ‰ v  ¶ R    µ   R    ¶   Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    ·   Q    ƒ u   8 V   … €  ¹ R    ¸   Q    … t   8 ^   ~ ƒ  º R    ¹   Q    ~ s   8 m   o …  » R    º   Q    o r   8 g   v ~  ¼ R    »   R    ¼   R    y   Q    : y   8 6   4 b  ½ R    h   R    ½   R    c   R    [    Q    K ~   8 J   N H  ¾ R    Q !  Q    H    8 F   K   ¿ R    ¾ "  R    ¿ #  R    ;    + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( airO    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000386.x_b
-BIN000000015782
+BIN000000015776
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5461,8 +5461,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000386.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000386.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000386.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000386.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5495,7 +5495,7 @@ mÅÕ)Ò¿d›ŒÃÆÕ¿F™2ÉÈ©?kÑ´›(ï?4Ä=±OÏ¿        6Ä=±OÏ?mÑ´›(ï?         vŞ   y
  ºR    ¹—  Q    0  8    ş  »R    º˜  Q    ş 1  8 ü   û  ¼R    »™  Q    û 2  8 Ã   ş Â  ½R    ¼š  Q    Â 3  8 ¾   û ø  ¾R    ½›  Q    ø 4  8 Ä   Â ÷  ¿R    ¾œ  Q    ÷ 5  8 Ë   ø É  ÀR    ¿  Q    É 6  8 @   ÷ Ç  ÁR    À  R    ÁŸ  R    Ê    Q    : Q  8 6   4 ®  ÂQ    ¬ S  8 «   ® ©  ÃR    ° »  Q    © T  8 §   ¬ ¥  ÄR    Ã¼  Q    ¥ U  8 £   © ¡  ÅR    Ä½  Q    ¡ V  8 Ÿ   ¥   ÆR    Å¾  Q     W  8 ›   ¡ ™  ÇR    Æ¿  Q    ™ X  8 —    •  ÈR    ÇÀ  Q    • Y  8 “   ™ ‘  ÉR    ÈÁ  Q    ‘ Z  8    • ‡  ÊR    ÉÂ  Q    ‡ [  8 …   ‘ ~  ËR    ÊÃ  R    ËÄ  R    Âº  R    ˆ Å  R     Æ  Q    o _  8 n   r l  ÌR    u Ç  Q    l `  8 j   o h  ÍR    ÌÈ  Q    h a  8 f   l d  ÎR    ÍÉ  Q    d b  8 b   h `  ÏR    ÎÊ  Q    ` c  8 ^   d \  ĞR    ÏË  Q    \ d  8 Z   ` X  ÑR    ĞÌ  Q    X e  8 V   \ T  ÒR    ÑÍ  Q    T f  8 R   X P  ÓR    ÒÎ  Q    P g  8 N   T L  ÔR    ÓÏ  Q    L h  8 J   P H  ÕR    ÔĞ  Q    H i  8 F   L   ÖR    ÕÑ  R    ÖÒ  R    ; ¹   +       	  S J    )         ’H '                P    & 8 ×(#                        T    ( copperO    ×AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000069.x_b
-BIN000000004273
+BIN000000004267
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5510,8 +5510,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000069.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000069.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000069.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000069.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5526,7 +5526,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
  +    	 Q    S 9   6  U V  Q  W R    T F   Q    U 8   N  X S    Y Q    V C   Z  S '   [ R    W E   P    Z \ ] h                      Q    ' D   ^  V    _ S    [ è?è?è?P    ^ ` a Q             T    _ Port_p3O    a SDL/TYSA_NAMEO    ] SDL/TYSA_COLOUR_2P    N  b (#                     Q    X 7      U    c R    Y     ÿÿÿÿÀÀÀ€   T    c Port_p3O    b AEDT_BODYFlagGroupColor_V1 E     - < F   -Q    8 @   6 -   3 C  d R    H M   R    d L    =     A 4 +   -R    D N   R    9 K   J    )         X U B V '                P    & 6 e (#                        T    ( pecO    e AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000059.x_b
-BIN000000004273
+BIN000000004267
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5541,8 +5541,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000059.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000059.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000059.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000059.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5557,7 +5557,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
  +    	 Q    S 9   6  U V  Q  W R    T <   Q    U 8   N  X S    Y Q    V C   Z  S '   [ R    W ;   P    Z \ ] h                      Q    ' D   ^  V    _ S    [ è?è?è?P    ^ ` a Q             T    _ Port_p2O    a SDL/TYSA_NAMEO    ] SDL/TYSA_COLOUR_2P    N  b (#                     Q    X 7      U    c R    Y     ÿÿÿÿÀÀÀ€   T    c Port_p2O    b AEDT_BODYFlagGroupColor_V1 E     - < F   -Q    8 @   6 -   3 C  d R    H C   R    d B    =     A 4 +   -R    D D   R    9 A   J    )         X U B V '                P    & 6 e (#                        T    ( pecO    e AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0001223.x_b
-BIN000000009075
+BIN000000009069
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5572,8 +5572,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001223.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001223.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001223.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001223.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5589,7 +5589,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   +èû©ñÒMÖ?š™™™™™Ñ?8-xÑW¶?pLXèz¶ë¿f     à¿        f     à?pLXèz¶ë¿        2 Ê y    ³ Ë ,  +şÔxé&1Ö?‡Õ‰èBËÑ?8-xÑW¶?       €      ğ¿                       €      ğ¿2 Ë x    ‡ Á Ê  +*‡ÙÎ÷Õ?‡Õ‰èBËÑ?8-xÑW¶?¬LXèz¶ë?ôÿÿÿÿÿß¿       €öÿÿÿÿÿß?®LXèz¶ë?         ‡ o   Ì   n™’¼Â ³ ‚ 	 Ë -   ³ 0 2 Á w     ¼ Ë  +A`åĞ"ÛÕ?š™™™™™Ñ?8-xÑW¶?ÑLXèz¶ë?{ÿÿÿÿÿß?        {ÿÿÿÿÿß¿ÑLXèz¶ë?        Q    Ì ‘   8 ‡   È ½  Í P    8 Î Ï (#                     Q    È    8 ³   Æ Ì  Ğ Q    ½ ’   8    Ì »  Ñ R ÿ   Í Ë  R    Ñ Ì  R    Ğ Ê  O    Ï AEDT_EntityID_V1 M  m n 2 J I š  ¯ + 2  m M h F ¸   ¨ +R    É É  Q    Å    8  Ò Ó  Ã  Ô R    Ç È  Q    Ò Œ   Î  Õ Å    Ö Q    Ó ´   ×  Å '   Ø R    Ô Ç  P    × Ù Ú h                      Q    ' µ   Û  Ó    Ü S    Ø è?è?è?P    Û İ Ş Q             T    Ü via_5O    Ş SDL/TYSA_NAMEO    Ú SDL/TYSA_COLOUR_2P    Î  ß (#                     Q    Õ ‹      Ò    à R    Ö     ÿÿÿÿÀÀÀ€   T    à via_5O    ß AEDT_BODYFlagGroupColor_V12 Â W    ¶ À ¼  +                p™Óe1±©?               €      ğ?      ğ?               € ¶ <   á   n™’¼Â | ´ 	 Â -   | 0 2 À #    |  Â  +                8-xÑW¶?               €      ğ?      ğ?               €Q    á •   8 ¶   ¾ 1  â Q    ¾ ”   8 |   » á  ã Q    1 –   8    á ®  ä R    â Ï  R    ä Ğ  R    ã Î  R    ¿ Í   =  < o 5 a ¹ —  ¸ + o  < u = i h p  n + p    å   n™’¼Âo € — æ    Q    å     8 p   ç ™  è  €    ç   n™’¼Âu z p •     æ 	    p  •  +èû©ñÒMÖ?š™™™™™Ñ?8-xÑW¶?f     à¿oLXèz¶ë?         •     € æ …  +şÔxé&1Ö?‡Õ‰èBËÑ?8-xÑW¶?      ğ¿                Q    ç Ÿ   8 €   „ å  é Q    „    8 z    ç  ê R    é Ù  R    ê Ø  Q    ™ ¡   8 —   å ¦  ë R    è Ú  Q    ¦ ¢   8 f   ™ ¤  ì R    ë Û  Q    ¤ £   8 ^   ¦ ¢  í R    ì Ü  Q    ¢ ¤   8 ‰   ¤    î R    í İ  Q      ¥   8    ¢ œ  ï R    î Ş  Q    œ ¦   8 š     9  ğ R    ï ß  Q    9 §   8    œ 4  ñ R    ğ à  R    ñ á     ±  Q q ƒ ‹  y - ƒ  ‚ T y N  ‹  ˆ +Q    ­ ˜   8 ‹   ® Š  ò R    ° Ñ  Q    Š ™   8 †   ­ «  ó R    ò Ò  Q    « š   8 Œ   Š ª  ô R    ó Ó  Q    ª ›   8 “   « ‘  õ R    ô Ô  Q    ‘ œ   8 @   ª   ö R    õ Õ  R    ö Ö  R    ’ ×  Q    : ©   8 6   4 v  ÷ Q    t «   8 q   v k  ø R    x ä  Q    k ¬   8 i   t b  ù R    ø å  R    ù æ  R    ÷ ã  R    l ç  R    c è  Q    S °   8 R   V P  ú R    Y é  Q    P ±   8 N   S L  û R    ú ê  Q    L ²   8 J   P H  ü R    û ë  Q    H ³   8 F   L   ı R    ü ì  R    ı í  R    ; â   + ƒ       	  S J    )         Õ Ò H Ó '                P    & 8 ş (#                        T    ( copperO    ş AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0001064.x_b
-BIN000000007157
+BIN000000007151
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5604,8 +5604,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001064.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001064.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001064.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001064.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5621,7 +5621,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   +ÍÌÌÌÌÌÜ?ÍÌÌÌÌÌÜ?#-•·#œ¶?       €      ğ¿                       €      ğ¿2 — U    u ˜ ,  +š™™™™™¹?ÍÌÌÌÌÌÜ?#-•·#œ¶?      ğ?                                      ğ¿2 ˜ T    Œ ™ —  +š™™™™™¹?š™™™™™¹?#-•·#œ¶?       €      ğ?                       €      ğ? Œ M   š   n™’¼Âi u \ 	 ˜ -  i u 0 2 ™ ?     › ˜  +                7-xÑW¶?               €      ğ?      ğ?               €  ,   œ   n™’¼Â i  	 ™ -   i 0 2 ›     i  ™  +                #-•·#œ¶?               €      ğ?      ğ?               € i       n™’¼Â Œ < 	 › +   Œ 0 Q     j   8 i   š œ   P    8 Ÿ   (#                     Q    š i   8 Œ   •   ¡ Q    œ k   8     1  ¢ R ÿ    -  Q    1 l   8    œ s  £ R    ¢ .  Q    s m   8 3   1 Š  ¤ R    £ /  R    ¤ 0  Q    • h   8 u   “ š  ¥ R    ¡ ,  R    ¥ +  O      AEDT_EntityID_V1R    – *  Q    ’ e   8  ¦ §  ‘  ¨ R    ” )  Q    ¦ d   Ÿ  © ’    ª Q    § €   «  ’ '   ¬ R    ¨ (  P    « ­ ® h                      Q    '    ¯  §    ° S    ¬ şıııııí?•”””””Ä?•”””””Ä?P    ¯ ± ² Q             T    ° topO    ² SDL/TYSA_NAMEO    ® SDL/TYSA_COLOUR_2P    Ÿ  ³ (#                     Q    © c      ¦    ´ R    ª     ÿÿÿÿ))ï€   T    ´ topO    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹ 1  Q    x p   8 @   ‰ v  ¶ R    µ 2  R    ¶ 3  Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    · :  Q    ƒ u   8 V   … €  ¹ R    ¸ 9  Q    … t   8 ^   ~ ƒ  º R    ¹ 8  Q    ~ s   8 m   o …  » R    º 7  Q    o r   8 g   v ~  ¼ R    » 6  R    ¼ 5  R    y 4  Q    : y   8 6   4 b  ½ R    h =  R    ½ <  R    c >  R    [ ?  Q    K ~   8 J   N H  ¾ R    Q @  Q    H    8 F   K   ¿ R    ¾ A  R    ¿ B  R    ; ;   + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( copperO    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0001145.x_b
-BIN000000009075
+BIN000000009069
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5636,8 +5636,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001145.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001145.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001145.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001145.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5653,7 +5653,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   +C`åĞ"ÛÕ¿š™™™™™Ñ¿8-xÑW¶?’LXèz¶ë¿(     à¿        )     à?”LXèz¶ë¿        2 Ê y    ³ Ë ,  +-‡ÙÎ÷Õ¿¬]©JğgÑ¿8-xÑW¶?       €      ğ¿                       €      ğ¿2 Ë x    ‡ Á Ê  +ÿÔxé&1Ö¿¬]©JğgÑ¿8-xÑW¶?’LXèz¶ë?(     à¿       €)     à?”LXèz¶ë?         ‡ o   Ì   n™’¼Â ³ ‚ 	 Ë -   ³ 0 2 Á w     ¼ Ë  +éû©ñÒMÖ¿š™™™™™Ñ¿8-xÑW¶?¬LXèz¶ë?ôÿÿÿÿÿß?        öÿÿÿÿÿß¿®LXèz¶ë?        Q    Ì ‘   8 ‡   È ½  Í P    8 Î Ï (#                     Q    È    8 ³   Æ Ì  Ğ Q    ½ ’   8    Ì »  Ñ R ÿ   Í }  R    Ñ ~  R    Ğ |  O    Ï AEDT_EntityID_V1 M  m n 2 J I š  ¯ + 2  m M h F ¸   ¨ +R    É {  Q    Å    8  Ò Ó  Ã  Ô R    Ç z  Q    Ò Œ   Î  Õ Å    Ö Q    Ó ´   ×  Å '   Ø R    Ô y  P    × Ù Ú h                      Q    ' µ   Û  Ó    Ü S    Ø è?è?è?P    Û İ Ş Q             T    Ü via_3O    Ş SDL/TYSA_NAMEO    Ú SDL/TYSA_COLOUR_2P    Î  ß (#                     Q    Õ ‹      Ò    à R    Ö     ÿÿÿÿÀÀÀ€   T    à via_3O    ß AEDT_BODYFlagGroupColor_V12 Â W    ¶ À ¼  +                p™Óe1±©?               €      ğ?      ğ?               € ¶ <   á   n™’¼Â | ´ 	 Â -   | 0 2 À #    |  Â  +                8-xÑW¶?               €      ğ?      ğ?               €Q    á •   8 ¶   ¾ 1  â Q    ¾ ”   8 |   » á  ã Q    1 –   8    á ®  ä R    â   R    ä ‚  R    ã €  R    ¿    =  < o 5 a ¹ —  ¸ + o  < u = i h p  n + p    å   n™’¼Âo € — æ    Q    å     8 p   ç ™  è  €    ç   n™’¼Âu z p •     æ 	    p  •  +C`åĞ"ÛÕ¿š™™™™™Ñ¿8-xÑW¶?)     à¿”LXèz¶ë?         •     € æ …  +-‡ÙÎ÷Õ¿¬]©JğgÑ¿8-xÑW¶?      ğ¿                Q    ç Ÿ   8 €   „ å  é Q    „    8 z    ç  ê R    é ‹  R    ê Š  Q    ™ ¡   8 —   å ¦  ë R    è Œ  Q    ¦ ¢   8 f   ™ ¤  ì R    ë   Q    ¤ £   8 ^   ¦ ¢  í R    ì   Q    ¢ ¤   8 ‰   ¤    î R    í   Q      ¥   8    ¢ œ  ï R    î   Q    œ ¦   8 š     9  ğ R    ï ‘  Q    9 §   8    œ 4  ñ R    ğ ’  R    ñ “     ±  Q q ƒ ‹  y - ƒ  ‚ T y N  ‹  ˆ +Q    ­ ˜   8 ‹   ® Š  ò R    ° ƒ  Q    Š ™   8 †   ­ «  ó R    ò „  Q    « š   8 Œ   Š ª  ô R    ó …  Q    ª ›   8 “   « ‘  õ R    ô †  Q    ‘ œ   8 @   ª   ö R    õ ‡  R    ö ˆ  R    ’ ‰  Q    : ©   8 6   4 v  ÷ Q    t «   8 q   v k  ø R    x –  Q    k ¬   8 i   t b  ù R    ø —  R    ù ˜  R    ÷ •  R    l ™  R    c š  Q    S °   8 R   V P  ú R    Y ›  Q    P ±   8 N   S L  û R    ú œ  Q    L ²   8 J   P H  ü R    û   Q    H ³   8 F   L   ı R    ü   R    ı Ÿ  R    ; ”   + ƒ       	  S J    )         Õ Ò H Ó '                P    & 8 ş (#                        T    ( copperO    ş AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0001091.x_b
-BIN000000007163
+BIN000000007157
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5668,8 +5668,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001091.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001091.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001091.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001091.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5685,7 +5685,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   +ÍÌÌÌÌÌÜ¿ÍÌÌÌÌÌÜ¿#-•·#œ¶?              ğ?       €                      ğ?2 — U    u ˜ ,  +š™™™™™¹¿ÍÌÌÌÌÌÜ¿#-•·#œ¶?      ğ¿               €       €              ğ?2 ˜ T    Œ ™ —  +š™™™™™¹¿š™™™™™¹¿#-•·#œ¶?              ğ¿                       €      ğ¿ Œ M   š   n™’¼Âi u \ 	 ˜ -  i u 0 2 ™ ?     › ˜  +                7-xÑW¶?       €              ğ?      ğ?                  ,   œ   n™’¼Â i  	 ™ -   i 0 2 ›     i  ™  +                #-•·#œ¶?       €              ğ?      ğ?                 i       n™’¼Â Œ < 	 › +   Œ 0 Q     j   8 i   š œ   P    8 Ÿ   (#                     Q    š i   8 Œ   •   ¡ Q    œ k   8     1  ¢ R ÿ    H  Q    1 l   8    œ s  £ R    ¢ I  Q    s m   8 3   1 Š  ¤ R    £ J  R    ¤ K  Q    • h   8 u   “ š  ¥ R    ¡ G  R    ¥ F  O      AEDT_EntityID_V1R    – E  Q    ’ e   8  ¦ §  ‘  ¨ R    ” D  Q    ¦ d   Ÿ  © ’    ª Q    § €   «  ’ '   ¬ R    ¨ C  P    « ­ ® h                      Q    '    ¯  §    ° S    ¬ şıııııí?•”””””Ä?•”””””Ä?P    ¯ ± ² Q             T    ° top_L1O    ² SDL/TYSA_NAMEO    ® SDL/TYSA_COLOUR_2P    Ÿ  ³ (#                     Q    © c      ¦    ´ R    ª     ÿÿÿÿ))ï€   T    ´ top_L1O    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹ L  Q    x p   8 @   ‰ v  ¶ R    µ M  R    ¶ N  Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    · U  Q    ƒ u   8 V   … €  ¹ R    ¸ T  Q    … t   8 ^   ~ ƒ  º R    ¹ S  Q    ~ s   8 m   o …  » R    º R  Q    o r   8 g   v ~  ¼ R    » Q  R    ¼ P  R    y O  Q    : y   8 6   4 b  ½ R    h X  R    ½ W  R    c Y  R    [ Z  Q    K ~   8 J   N H  ¾ R    Q [  Q    H    8 F   K   ¿ R    ¾ \  R    ¿ ]  R    ; V   + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( copperO    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000494.x_b
-BIN000000007165
+BIN000000007159
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5700,8 +5700,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000494.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000494.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000494.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000494.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5717,7 +5717,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   +š™™™™™á?š™™™™™á?ÀÕÿ9Ì—'?       €      ğ¿                       €      ğ¿2 — U    u ˜ ,  +š™™™™™á¿š™™™™™á?ÀÕÿ9Ì—'?      ğ?                                      ğ¿2 ˜ T    Œ ™ —  +š™™™™™á¿š™™™™™á¿ÀÕÿ9Ì—'?       €      ğ?                       €      ğ? Œ M   š   n™’¼Âi u \ 	 ˜ -  i u 0 2 ™ ?     › ˜  +               €                       €      ğ?      ğ?               €  ,   œ   n™’¼Â i  	 ™ -   i 0 2 ›     i  ™  +               €ÀÕÿ9Ì—'?               €      ğ?      ğ?               € i       n™’¼Â Œ < 	 › +   Œ 0 Q     j   8 i   š œ   P    8 Ÿ   (#                     Q    š i   8 Œ   •   ¡ Q    œ k   8     1  ¢ R ÿ    ó  Q    1 l   8    œ s  £ R    ¢ ô  Q    s m   8 3   1 Š  ¤ R    £ õ  R    ¤ ö  Q    • h   8 u   “ š  ¥ R    ¡ ò  R    ¥ ñ  O      AEDT_EntityID_V1R    – ğ  Q    ’ e   8  ¦ §  ‘  ¨ R    ” ï  Q    ¦ d   Ÿ  © ’    ª Q    § €   «  ’ '   ¬ R    ¨ î  P    « ­ ® h                      Q    '    ¯  §    ° S    ¬ ×?ÑĞĞĞĞĞĞ?        P    ¯ ± ² Q             T    ° chassisO    ² SDL/TYSA_NAMEO    ® SDL/TYSA_COLOUR_2P    Ÿ  ³ (#                     Q    © c      ¦    ´ R    ª     ÿÿÿÿ C\€   T    ´ chassisO    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹ ÷  Q    x p   8 @   ‰ v  ¶ R    µ ø  R    ¶ ù  Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    ·    Q    ƒ u   8 V   … €  ¹ R    ¸ ÿ  Q    … t   8 ^   ~ ƒ  º R    ¹ ş  Q    ~ s   8 m   o …  » R    º ı  Q    o r   8 g   v ~  ¼ R    » ü  R    ¼ û  R    y ú  Q    : y   8 6   4 b  ½ R    h   R    ½   R    c   R    [   Q    K ~   8 J   N H  ¾ R    Q   Q    H    8 F   K   ¿ R    ¾   R    ¿   R    ;    + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( copperO    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000049.x_b
-BIN000000004273
+BIN000000004267
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5732,8 +5732,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000049.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000049.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000049.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000049.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5748,7 +5748,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
  +    	 Q    S 9   6  U V  Q  W R    T 2   Q    U 8   N  X S    Y Q    V C   Z  S '   [ R    W 1   P    Z \ ] h                      Q    ' D   ^  V    _ S    [ è?è?è?P    ^ ` a Q             T    _ Port_p1O    a SDL/TYSA_NAMEO    ] SDL/TYSA_COLOUR_2P    N  b (#                     Q    X 7      U    c R    Y     ÿÿÿÿÀÀÀ€   T    c Port_p1O    b AEDT_BODYFlagGroupColor_V1 E     - < F   -Q    8 @   6 -   3 C  d R    H 9   R    d 8    =     A 4 +   -R    D :   R    9 7   J    )         X U B V '                P    & 6 e (#                        T    ( pecO    e AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000929.x_b
-BIN000000007168
+BIN000000007162
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5763,8 +5763,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000929.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000929.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000929.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000929.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5780,7 +5780,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   +.²ï§Æá?.²ï§Æá?ÒŞà“©²?       €      ğ¿                       €      ğ¿2 — U    u ˜ ,  +.²ï§Æá¿.²ï§Æá?ÒŞà“©²?      ğ?                                      ğ¿2 ˜ T    Œ ™ —  +.²ï§Æá¿.²ï§Æá¿ÒŞà“©²?       €      ğ?                       €      ğ? Œ M   š   n™’¼Âi u \ 	 ˜ -  i u 0 2 ™ ?     › ˜  +                ô‰<Iºf²?               €      ğ?      ğ?               €  ,   œ   n™’¼Â i  	 ™ -   i 0 2 ›     i  ™  +                ÒŞà“©²?               €      ğ?      ğ?               € i       n™’¼Â Œ < 	 › +   Œ 0 Q     j   8 i   š œ   P    8 Ÿ   (#                     Q    š i   8 Œ   •   ¡ Q    œ k   8     1  ¢ R ÿ    ¦  Q    1 l   8    œ s  £ R    ¢ §  Q    s m   8 3   1 Š  ¤ R    £ ¨  R    ¤ ©  Q    • h   8 u   “ š  ¥ R    ¡ ¥  R    ¥ ¤  O      AEDT_EntityID_V1R    – £  Q    ’ e   8  ¦ §  ‘  ¨ R    ” ¢  Q    ¦ d   Ÿ  © ’    ª Q    § €   «  ’ '   ¬ R    ¨ ¡  P    « ­ ® h                      Q    '    ¯  §    ° S    ¬ Ñ?XXXXXXØ?Ó?P    ¯ ± ² Q             T    ° prepreg1O    ² SDL/TYSA_NAMEO    ® SDL/TYSA_COLOUR_2P    Ÿ  ³ (#                     Q    © c      ¦    ´ R    ª    ÿÿÿÿLaD€   T    ´ prepreg1O    ³ AEDT_BODYFlagGroupColor_V1Q    ‰ o   8 z   Š x  µ R    ‹ ª  Q    x p   8 @   ‰ v  ¶ R    µ «  R    ¶ ¬  Q    9 w   8    € 4  · Q    € v   8 r   ƒ 9  ¸ R    · ³  Q    ƒ u   8 V   … €  ¹ R    ¸ ²  Q    … t   8 ^   ~ ƒ  º R    ¹ ±  Q    ~ s   8 m   o …  » R    º °  Q    o r   8 g   v ~  ¼ R    » ¯  R    ¼ ®  R    y ­  Q    : y   8 6   4 b  ½ R    h ¶  R    ½ µ  R    c ·  R    [ ¸  Q    K ~   8 J   N H  ¾ R    Q ¹  Q    H    8 F   K   ¿ R    ¾ º  R    ¿ »  R    ; ´   + ]       	  S J    )         © ¦ H § '                P    & 8 À (#                        T    ( ro4450fO    À AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0001184.x_b
-BIN000000009075
+BIN000000009069
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5795,8 +5795,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001184.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0001184.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001184.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0001184.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;
@@ -5812,7 +5812,7 @@ notransmit   lCCCDCCDIfinger_index   dIfinger_blockô CZ          
   +mçû©ñÒÑ?®GázÖ?8-xÑW¶?’LXèz¶ë¿(     à¿        )     à?”LXèz¶ë¿        2 Ê y    ³ Ë ,  +ƒÀÊ¡E¶Ñ?ê70$FÖ?8-xÑW¶?       €      ğ¿                       €      ğ¿2 Ë x    ‡ Á Ê  +°rh‘í|Ñ?ê70$FÖ?8-xÑW¶?ÑLXèz¶ë?{ÿÿÿÿÿß¿       €{ÿÿÿÿÿß?ÑLXèz¶ë?         ‡ o   Ì   n™’¼Â ³ ‚ 	 Ë -   ³ 0 2 Á w     ¼ Ë  +ÇK7‰A`Ñ?®GázÖ?8-xÑW¶?¬LXèz¶ë?ôÿÿÿÿÿß?        öÿÿÿÿÿß¿®LXèz¶ë?        Q    Ì ‘   8 ‡   È ½  Í P    8 Î Ï (#                     Q    È    8 ³   Æ Ì  Ğ Q    ½ ’   8    Ì »  Ñ R ÿ   Í ¤  R    Ñ ¥  R    Ğ £  O    Ï AEDT_EntityID_V1 M  m n 2 J I š  ¯ + 2  m M h F ¸   ¨ +R    É ¢  Q    Å    8  Ò Ó  Ã  Ô R    Ç ¡  Q    Ò Œ   Î  Õ Å    Ö Q    Ó ´   ×  Å '   Ø R    Ô    P    × Ù Ú h                      Q    ' µ   Û  Ó    Ü S    Ø è?è?è?P    Û İ Ş Q             T    Ü via_4O    Ş SDL/TYSA_NAMEO    Ú SDL/TYSA_COLOUR_2P    Î  ß (#                     Q    Õ ‹      Ò    à R    Ö     ÿÿÿÿÀÀÀ€   T    à via_4O    ß AEDT_BODYFlagGroupColor_V12 Â W    ¶ À ¼  +                p™Óe1±©?               €      ğ?      ğ?               € ¶ <   á   n™’¼Â | ´ 	 Â -   | 0 2 À #    |  Â  +                8-xÑW¶?               €      ğ?      ğ?               €Q    á •   8 ¶   ¾ 1  â Q    ¾ ”   8 |   » á  ã Q    1 –   8    á ®  ä R    â ¨  R    ä ©  R    ã §  R    ¿ ¦   =  < o 5 a ¹ —  ¸ + o  < u = i h p  n + p    å   n™’¼Âo € — æ    Q    å     8 p   ç ™  è  €    ç   n™’¼Âu z p •     æ 	    p  •  +mçû©ñÒÑ?®GázÖ?8-xÑW¶?)     à¿”LXèz¶ë?         •     € æ …  +ƒÀÊ¡E¶Ñ?ê70$FÖ?8-xÑW¶?      ğ¿                Q    ç Ÿ   8 €   „ å  é Q    „    8 z    ç  ê R    é ²  R    ê ±  Q    ™ ¡   8 —   å ¦  ë R    è ³  Q    ¦ ¢   8 f   ™ ¤  ì R    ë ´  Q    ¤ £   8 ^   ¦ ¢  í R    ì µ  Q    ¢ ¤   8 ‰   ¤    î R    í ¶  Q      ¥   8    ¢ œ  ï R    î ·  Q    œ ¦   8 š     9  ğ R    ï ¸  Q    9 §   8    œ 4  ñ R    ğ ¹  R    ñ º     ±  Q q ƒ ‹  y - ƒ  ‚ T y N  ‹  ˆ +Q    ­ ˜   8 ‹   ® Š  ò R    ° ª  Q    Š ™   8 †   ­ «  ó R    ò «  Q    « š   8 Œ   Š ª  ô R    ó ¬  Q    ª ›   8 “   « ‘  õ R    ô ­  Q    ‘ œ   8 @   ª   ö R    õ ®  R    ö ¯  R    ’ °  Q    : ©   8 6   4 v  ÷ Q    t «   8 q   v k  ø R    x ½  Q    k ¬   8 i   t b  ù R    ø ¾  R    ù ¿  R    ÷ ¼  R    l À  R    c Á  Q    S °   8 R   V P  ú R    Y Â  Q    P ±   8 N   S L  û R    ú Ã  Q    L ²   8 J   P H  ü R    û Ä  Q    H ³   8 F   L   ı R    ü Å  R    ı Æ  R    ; »   + ƒ       	  S J    )         Õ Ò H Ó '                P    & 8 ş (#                        T    ( copperO    ş AEDT_MaterialName_V1  $end 'x_b'
 $begin 'x_b'
 Design_0.setup/NativeGeometryFiles/0000224.x_b
-BIN000000015782
+BIN000000015776
 **ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz**************************
 **PARASOLID !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789**************************
 **PART1;
@@ -5827,8 +5827,8 @@ SITE=unknown;
 USER=unknown;
 FORMAT=binary;
 GUISE=transmit;
-KEY=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000224.x_b;
-FILE=/tmp/place0aHJ6J79854178540252730.setup/Design_0.setup/NativeGeometryFiles/0000224.x_b;
+KEY=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000224.x_b;
+FILE=/tmp/placehR2w2O58317953334425.setup/Design_0.setup/NativeGeometryFiles/0000224.x_b;
 DATE=unknown;
 **PART2;
 SCH=SCH_3501210_35102;

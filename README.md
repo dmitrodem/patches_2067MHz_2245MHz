@@ -41,10 +41,12 @@
 
 Стек приведён непосредственно из [`rezonit_stackup.xml`](rezonit_stackup.xml). Единицы толщины в XML — `µm`; порядок указан сверху вниз.
 
+[`img/hfss_stackup.png`](img/hfss_stackup.png)
+
 | Порядок | Слой | Тип | Материал | Толщина |
 | ---: | --- | --- | --- | ---: |
 | 1 | `top` | conductor | copper | 18 µm |
-| 2 | `substrate1` | dielectric | ro4450f | 1524 µm |
+| 2 | `substrate1` | dielectric | ro4003 | 1524 µm |
 | 3 | `prepreg1` | dielectric | ro4450f | 102 µm |
 | 4 | `substrate2` | dielectric | ro4003 | 1524 µm |
 | 5 | `prepreg2` | dielectric | ro4450f | 102 µm |
