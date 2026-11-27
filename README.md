@@ -53,7 +53,6 @@
 | 6 | `l1` | слой проводника | copper | 18 µm |
 | 7 | `substrate3` | dielectric | ro4003 | 508 µm |
 | 8 | `bottom` | conductor | copper | 18 µm |
-| 9 | `res_film` | conductor | copper | 0 µm |
 
 Служебные слои `Outline`, `Assembly Top` и `Silkscreen Top` также определены в XML, но не имеют толщины и не являются частью электрического сечения.
 
