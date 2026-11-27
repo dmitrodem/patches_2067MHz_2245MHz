@@ -41,7 +41,7 @@
 
 Стек приведён непосредственно из [`rezonit_stackup.xml`](rezonit_stackup.xml). Единицы толщины в XML — `µm`; порядок указан сверху вниз.
 
-[`img/hfss_stackup.png`](img/hfss_stackup.png)
+![Стек слоев в HFSS](img/hfss_stackup.png)
 
 | Порядок | Слой | Тип | Материал | Толщина |
 | ---: | --- | --- | --- | ---: |
